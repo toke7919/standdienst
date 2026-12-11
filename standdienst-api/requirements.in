@@ -5,6 +5,7 @@ flask-jwt-extended>=4.6
 flask-mail>=0.9
 flask-limiter[redis]>=3.5
 redis>=5.2.1,<8  # 8.x = Major-Update, zurückgestellt
+deprecated<3  # transitiv via limits; 3.x verlangt Python >=3.12, unterstützt wird ab 3.11 (CI-Matrix)
 flask-cors>=4.0
 marshmallow>=3.21
 marshmallow-sqlalchemy>=1.1

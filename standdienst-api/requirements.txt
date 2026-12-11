@@ -4,11 +4,11 @@
 #
 #    pip-compile --output-file=requirements.txt requirements.in
 #
-alembic==1.19.1
+alembic==1.20.1
     # via flask-migrate
 apscheduler==3.11.3
     # via -r requirements.in
-bcrypt==5.0.0
+bcrypt==5.1.0
     # via -r requirements.in
 blinker==1.9.0
     # via
@@ -20,16 +20,16 @@ cairocffi==1.7.1
     # via cairosvg
 cairosvg==2.9.1
     # via -r requirements.in
-cbor2==6.1.4
+cbor2==6.3.0
     # via webauthn
 cffi==2.1.1
     # via
     #   cairocffi
     #   cryptography
     #   weasyprint
-click==8.5.0
+click==8.5.1
     # via flask
-cryptography==50.0.1
+cryptography==51.0.1
     # via
     #   -r requirements.in
     #   pyopenssl
@@ -43,7 +43,9 @@ defusedxml==0.7.1
     #   cairosvg
     #   odfpy
 deprecated==1.3.1
-    # via limits
+    # via
+    #   -r requirements.in
+    #   limits
 et-xmlfile==2.0.0
     # via openpyxl
 flask==3.1.3
@@ -70,15 +72,13 @@ flask-sqlalchemy==3.1.1
     # via
     #   -r requirements.in
     #   flask-migrate
-flask-swagger-ui==5.32.14
+flask-swagger-ui==5.36.0
     # via -r requirements.in
-fonttools[woff]==4.64.0
+fonttools[woff]==4.69.1
     # via weasyprint
-greenlet==3.5.5
-    # via sqlalchemy
-gunicorn==26.2.0
+gunicorn==27.0.1
     # via -r requirements.in
-icalendar==7.3.0
+icalendar==7.3.3
     # via -r requirements.in
 itsdangerous==2.2.0
     # via flask
@@ -86,19 +86,19 @@ jinja2==3.1.6
     # via flask
 limits[redis]==5.8.0
     # via flask-limiter
-mako==1.4.1
+mako==1.4.3
     # via alembic
-markupsafe==3.0.3
+markupsafe==3.0.4
     # via
     #   flask
     #   jinja2
     #   mako
     #   werkzeug
-marshmallow==4.3.1
+marshmallow==4.4.0
     # via
     #   -r requirements.in
     #   marshmallow-sqlalchemy
-marshmallow-sqlalchemy==1.5.0
+marshmallow-sqlalchemy==1.6.0
     # via -r requirements.in
 odfpy==1.4.1
     # via -r requirements.in
@@ -106,7 +106,7 @@ openpyxl==3.1.5
     # via -r requirements.in
 ordered-set==4.1.0
     # via flask-limiter
-packaging==26.3
+packaging==26.4
     # via limits
 pillow==13.0.0
     # via
@@ -114,7 +114,7 @@ pillow==13.0.0
     #   cairosvg
     #   qrcode
     #   weasyprint
-psycopg2-binary==2.9.12
+psycopg2-binary==2.9.13
     # via -r requirements.in
 pyasn1==0.6.5
     # via
@@ -122,23 +122,23 @@ pyasn1==0.6.5
     #   webauthn
 pyasn1-modules==0.4.2
     # via webauthn
-pycparser==3.0
+pycparser==3.12
     # via cffi
-pydyf==0.12.1
+pydyf==0.13.0
     # via weasyprint
 pyjwt==2.15.1
     # via flask-jwt-extended
-pyopenssl==26.4.0
+pyopenssl==26.5.1
     # via webauthn
-pyotp==2.10.0
+pyotp==2.12.5
     # via -r requirements.in
-pyphen==0.18.1
+pyphen==0.19.0
     # via weasyprint
-python-dateutil==2.9.0.post0
+python-dateutil==4.0.0
     # via icalendar
-python-dotenv==1.2.3
+python-dotenv==1.2.4
     # via -r requirements.in
-pytz==2026.3.post1
+pytz==2026.6
     # via -r requirements.in
 qrcode[pil]==8.2
     # via -r requirements.in
@@ -146,9 +146,7 @@ redis==7.4.1
     # via
     #   -r requirements.in
     #   limits
-six==1.17.0
-    # via python-dateutil
-sqlalchemy==2.0.52
+sqlalchemy==2.1.10
     # via
     #   alembic
     #   flask-sqlalchemy
@@ -166,13 +164,15 @@ typing-extensions==4.16.0
     #   flask-limiter
     #   limits
     #   sqlalchemy
-tzdata==2026.3
-    # via icalendar
-tzlocal==5.4.4
+tzdata==2026.6
+    # via
+    #   icalendar
+    #   python-dateutil
+tzlocal==5.4.5
     # via apscheduler
 weasyprint==70.0
     # via -r requirements.in
-webauthn==3.0.0
+webauthn==3.0.1
     # via -r requirements.in
 webencodings==0.6.1
     # via
@@ -184,7 +184,7 @@ werkzeug==3.1.9
     #   flask
     #   flask-cors
     #   flask-jwt-extended
-wrapt==2.4.0
+wrapt==2.5.2
     # via deprecated
 zopfli==0.4.3
     # via fonttools
